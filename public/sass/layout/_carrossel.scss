@@ -1,0 +1,47 @@
+.andar {
+    overflow: hidden;
+}
+
+.andar figure {
+    width: 100%;
+    display: flex;
+    position: relative;
+    margin: 0;
+    left: 0;
+    animation: 10s andar infinite;
+}
+
+.andar figure img {
+    float: left;
+    width: 100%;
+}
+
+@keyframes andar {
+    0%{
+        left: 0;
+    }
+    20%{
+        left: 0;
+    }
+    25%{
+        left: -50%;
+    }
+    45%{
+        left: -50%;
+    }
+    50%{
+        left: -100%;
+    }
+    70%{
+        left: -100%;
+    }
+    75%{
+        left: -150%;
+    }
+    95%{
+        left: -150%;
+    }
+    100%{
+        left: 0;
+    }
+}

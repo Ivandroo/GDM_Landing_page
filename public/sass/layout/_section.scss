@@ -1,0 +1,219 @@
+.hero_content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero_upper_content {
+    width: 100%;
+    display: block;
+    padding: 6rem 2rem;
+    justify-content: space-between;
+}
+
+.hero_box_content {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero_text {
+    width: 45%;
+    align-items: center;
+    text-align: left;
+}
+
+.hero_text h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.hero_image {
+    width: 50%;
+}
+
+.hero_image img {
+    width: 100%;
+    height: 400px;
+}
+
+//middle section
+.hero_middle_content {
+    width: 100%;
+    padding: 2rem 1rem;
+    margin-top: 1.5rem;
+    color: $preto;
+    background-color: darken($branco, $amount: 2%);
+}
+
+// .hero_middle_content h1 {
+//     font-size: 1.6rem;
+//     text-align: center;
+//     font-weight: 500;
+//     margin-bottom: 1.25rem;
+//     color: $preto;
+// }
+
+.hero_box_middle {
+    display: flex;
+    width: 100%;
+    gap: 3rem;
+    text-align: center;
+    justify-content: space-around;
+}
+
+.hero_box_content_middle {
+    flex: 1 1 240px; /* cresce, encolhe, base 280px */
+    padding: 1rem;
+    text-align: left;
+    border-radius: 10px;
+    background-color: mix($branco, $cinza-claro, 92%); /* leve tom diferente */
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    // border: .5px solid darken($branco, $amount: 10%);
+}
+
+.hero_middle_text p {
+    line-height: 1.5;
+    color: $preto;
+    text-align: center;
+}
+
+.hero_middle_image {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero_middle_image img {
+    width: 50px;
+}
+
+.hero_box_content_middle h2 {
+    margin-bottom: 1rem;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: $azul;
+}
+
+//services section
+.hero_services_content {
+    width: 100%;
+    display: flex;
+    padding: 4rem 2rem;
+    margin-top: 1rem;
+    justify-content: space-around;
+}
+
+.hero_service_box {
+    width: 40%;
+    padding: 1rem;
+    border-radius: 4px;
+    // box-shadow: 0px 0px 10px rgba(0, 0, 0, .1);
+}
+
+.hero_service_box h1 {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: darken($azul, $amount: 15%);
+    font-weight: 600;
+}
+
+.hero_service_box p {
+    color: $preto;
+    line-height: 1.5;
+}
+
+.hero_title_services {
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    font-weight: 400;
+    color: darken($azul, $amount: 10%);
+}
+
+//marcas section
+.hero_marcas_content {
+    width: 100%;
+    padding: 4rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero_marcas_content h1, .hero_middle_content h1 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.hero_marcas_box {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.hero_marca {
+    width: 45%;
+    height: 250px;
+    display: flex;
+    padding: 1rem .2rem;
+    margin: .5rem;
+    border-radius: 4px;
+    transition: .3s;
+    justify-content: space-around;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, .2);
+}
+
+.hero_text_marca {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero_marca:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+    background-color: lighten($azul, $amount: 20%);
+    color: $branco;
+}
+
+.hero_text_marca h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: $azul;
+}
+
+.hero_logo_marca {
+    width: 20%;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+#gdf {
+    background-image: url(../assets/images/gdf.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#tvb {
+    background-image: url(../assets/images/trv.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#mgv {
+    background-image: url(../assets/images/magivic.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+#sct {
+    background-image: url(../assets/images/WhatsApp_Image_2025-11-27_at_14.08.15-removebg-preview.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+}
